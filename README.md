@@ -85,3 +85,4 @@ Community forum: https://ero-games.forumotion.com/f2-nu-carnival-hack
 ## Keywords
 
 *nu carnival mod, nu carnival mod download, nu carnival unlocked, nu carnival full version, nu carnival mod menu, nu carnival mod pc, nu carnival hack, nu carnival unlimited gems, nu carnival all scene, nu carnival*
+ 
